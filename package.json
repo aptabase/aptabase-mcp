@@ -1,6 +1,6 @@
 {
   "name": "aptabase-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "MCP server for querying Aptabase analytics from AI agents (Cursor, Claude Desktop, etc.)",
   "type": "module",
   "main": "dist/index.js",
